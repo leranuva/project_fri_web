@@ -91,6 +91,7 @@ class ProductController extends BaseAdminController
             'category' => ['nullable', 'string', 'max:255'],
             'arancel_code' => ['nullable', 'string', 'max:50'],
             'arancel_subpartida' => ['nullable', 'string', 'max:50'],
+            'tariff_entry_code' => ['nullable', 'string', 'regex:/^[0-9]{10}$/D', Rule::exists('tariff_entries', 'code')],
             'ad_valorem' => ['required', 'numeric', 'min:0', 'max:1'],
             'arancel_especifico' => ['nullable', 'numeric', 'min:0'],
             'new_percent' => ['nullable', 'numeric', 'min:0', 'max:1'],
@@ -113,7 +114,7 @@ class ProductController extends BaseAdminController
         $validated['arancel_especifico'] = $validated['arancel_especifico'] ?? 0;
         $validated['sort_order'] = $validated['sort_order'] ?? 0;
 
-        Product::create($validated);
+        Product::create($this->applyTariffSelection($validated));
 
         return $this->redirectSuccess('Producto creado exitosamente.');
     }
@@ -150,6 +151,7 @@ class ProductController extends BaseAdminController
             'category' => ['nullable', 'string', 'max:255'],
             'arancel_code' => ['nullable', 'string', 'max:50'],
             'arancel_subpartida' => ['nullable', 'string', 'max:50'],
+            'tariff_entry_code' => ['nullable', 'string', 'regex:/^[0-9]{10}$/D', Rule::exists('tariff_entries', 'code')],
             'ad_valorem' => ['required', 'numeric', 'min:0', 'max:1'],
             'arancel_especifico' => ['nullable', 'numeric', 'min:0'],
             'new_percent' => ['nullable', 'numeric', 'min:0', 'max:1'],
@@ -172,9 +174,20 @@ class ProductController extends BaseAdminController
         $validated['arancel_especifico'] = $validated['arancel_especifico'] ?? 0;
         $validated['sort_order'] = $validated['sort_order'] ?? 0;
 
-        $product->update($validated);
+        $product->update($this->applyTariffSelection($validated));
 
         return $this->redirectSuccess('Producto actualizado exitosamente.');
+    }
+
+    private function applyTariffSelection(array $data): array
+    {
+        $code = $data['tariff_entry_code'] ?? null;
+        if ($code !== null) {
+            $data['arancel_code'] = substr($code, 0, 4).'.'.substr($code, 4, 2).'.'.substr($code, 6, 2);
+            $data['arancel_subpartida'] = $data['arancel_code'].'.'.substr($code, 8, 2);
+        }
+
+        return $data;
     }
 
     /**

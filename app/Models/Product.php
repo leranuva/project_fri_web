@@ -28,6 +28,7 @@ class Product extends Model
         'name',
         'arancel_code',
         'arancel_subpartida',
+        'tariff_entry_code',
         'ad_valorem',
         'arancel_especifico',
         'new_percent',

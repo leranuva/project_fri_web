@@ -104,6 +104,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
 // Rutas de administración (requieren autenticación y rol admin)
 Route::middleware(['auth', 'verified', 'admin'])->prefix('admin')->name('admin.')->group(function () {
     Route::resource('users', \App\Http\Controllers\Admin\UserController::class);
+    Route::get('tariff-catalog/search', \App\Http\Controllers\Admin\TariffSearchController::class)->name('tariff-catalog.search');
     Route::resource('products', \App\Http\Controllers\Admin\ProductController::class);
     Route::resource('shipping-rates', \App\Http\Controllers\Admin\ShippingRateController::class);
     Route::resource('tax-rates', \App\Http\Controllers\Admin\TaxRateController::class);
