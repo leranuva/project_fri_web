@@ -231,6 +231,11 @@
                             <span>Productos</span>
                         </a>
                     </li>
+                    <li>
+                        <a href="{{ route('admin.tariff-catalog.index') }}" class="mobile-menu-link {{ request()->routeIs('admin.tariff-catalog.*') ? 'active theme-nav-active' : '' }}" @click="mobileMenuOpen = false">
+                            <span>Catálogo arancelario</span>
+                        </a>
+                    </li>
                 @endif
                 
                 <li class="mobile-menu-divider"></li>

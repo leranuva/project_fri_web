@@ -104,6 +104,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
 // Rutas de administración (requieren autenticación y rol admin)
 Route::middleware(['auth', 'verified', 'admin'])->prefix('admin')->name('admin.')->group(function () {
     Route::resource('users', \App\Http\Controllers\Admin\UserController::class);
+    Route::get('tariff-catalog', [\App\Http\Controllers\Admin\TariffCatalogController::class, 'index'])->name('tariff-catalog.index');
+    Route::get('tariff-catalog/document', [\App\Http\Controllers\Admin\TariffCatalogController::class, 'document'])->name('tariff-catalog.document');
+    Route::get('tariff-catalog/book/theme.css', [\App\Http\Controllers\Admin\TariffCatalogController::class, 'bookTheme'])->name('tariff-catalog.book-theme');
+    Route::get('tariff-catalog/book/{asset?}', [\App\Http\Controllers\Admin\TariffCatalogController::class, 'book'])
+        ->where('asset', '.*')->name('tariff-catalog.book');
     Route::get('tariff-catalog/search', \App\Http\Controllers\Admin\TariffSearchController::class)->name('tariff-catalog.search');
     Route::resource('products', \App\Http\Controllers\Admin\ProductController::class);
     Route::resource('shipping-rates', \App\Http\Controllers\Admin\ShippingRateController::class);

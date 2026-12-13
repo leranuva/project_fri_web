@@ -1,0 +1,15 @@
+{
+  "id": "/admin/tariff-catalog/book/",
+  "name": "Arancel del Ecuador",
+  "short_name": "Arancel Ecuador",
+  "lang": "es",
+  "start_url": "/admin/tariff-catalog/book/",
+  "scope": "/admin/tariff-catalog/book/",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#172a42",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

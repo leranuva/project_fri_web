@@ -56,6 +56,18 @@
             </x-ui.card>
         </div>
 
+        @if(Auth::user()->role === 'admin')
+            <x-ui.card glassmorphism="true" padding="lg" class="mb-6">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <div>
+                        <h2 class="text-xl font-semibold text-white">Catálogo arancelario</h2>
+                        <p class="mt-1 text-white/80">Consulta partidas, subpartidas y observaciones de la resolución COMEX 002-2023.</p>
+                    </div>
+                    <a href="{{ route('admin.tariff-catalog.index') }}" class="glass-button glass-button-sm">Consultar arancel</a>
+                </div>
+            </x-ui.card>
+        @endif
+
         {{-- Analytics de cotizaciones (solo para administradores) --}}
         @if(Auth::user()->role === 'admin' && isset($analytics))
         <x-ui.card glassmorphism="true" padding="lg" class="mb-6">

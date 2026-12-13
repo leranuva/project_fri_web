@@ -33,8 +33,15 @@ class AdminTariffPickerTest extends TestCase
             ],
         ]);
 
+        $catalogRoute = route('admin.tariff-catalog.index');
+        $this->get($catalogRoute)->assertRedirect(route('login'));
         $this->getJson(route('admin.tariff-catalog.search', ['q' => '84.71']))->assertUnauthorized();
         $this->actingAs(User::factory()->create(['role' => 'admin']));
+        $this->get($catalogRoute)->assertOk()->assertSee('Arancel del Ecuador')->assertSee('84.71');
+        $this->get(route('admin.tariff-catalog.index', ['chapter' => '84', 'level' => '10', 'q' => 'portátil']))
+            ->assertOk()->assertSee('8471.30.00.00')->assertDontSee('Máquinas automáticas');
+        $this->get(route('admin.tariff-catalog.index', ['parent' => '8471']))
+            ->assertOk()->assertSee('8471.30.00.00');
         $this->get(route('admin.products.create'))->assertOk()->assertSee('Buscar partida o subpartida');
         $this->getJson(route('admin.tariff-catalog.search', ['q' => '84.71']))
             ->assertOk()->assertJsonCount(2);
