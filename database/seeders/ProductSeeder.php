@@ -31,8 +31,9 @@ class ProductSeeder extends Seeder
                     'arancel_especifico' => $data['arancel_especifico'] ?? 0,
                     'new_percent' => $data['new_percent'] ?? null,
                     'category' => $data['category'] ?? null,
-                    'is_active' => true,
-                    'sort_order' => 0,
+                    'description' => $data['description'] ?? null,
+                    'is_active' => $data['is_active'] ?? true,
+                    'sort_order' => $data['sort_order'] ?? 0,
                 ]
             );
             $bar->advance();
