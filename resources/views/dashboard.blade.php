@@ -63,7 +63,10 @@
                         <h2 class="text-xl font-semibold text-white">Catálogo arancelario</h2>
                         <p class="mt-1 text-white/80">Consulta partidas, subpartidas y observaciones de la resolución COMEX 002-2023.</p>
                     </div>
-                    <a href="{{ route('admin.tariff-catalog.index') }}" class="glass-button glass-button-sm">Consultar arancel</a>
+                    <div class="flex flex-wrap gap-2">
+                        <a href="{{ route('admin.tariff-catalog.index') }}" class="glass-button glass-button-sm">Consultar arancel</a>
+                        <a href="{{ route('admin.tariff-report.index') }}" class="glass-button glass-button-sm">Informe de productos pendientes</a>
+                    </div>
                 </div>
             </x-ui.card>
         @endif

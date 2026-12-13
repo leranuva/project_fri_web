@@ -110,6 +110,7 @@ Route::middleware(['auth', 'verified', 'admin'])->prefix('admin')->name('admin.'
     Route::get('tariff-catalog/book/{asset?}', [\App\Http\Controllers\Admin\TariffCatalogController::class, 'book'])
         ->where('asset', '.*')->name('tariff-catalog.book');
     Route::get('tariff-catalog/search', \App\Http\Controllers\Admin\TariffSearchController::class)->name('tariff-catalog.search');
+    Route::get('tariff-report', \App\Http\Controllers\Admin\TariffReportController::class)->name('tariff-report.index');
     Route::resource('products', \App\Http\Controllers\Admin\ProductController::class);
     Route::resource('shipping-rates', \App\Http\Controllers\Admin\ShippingRateController::class);
     Route::resource('tax-rates', \App\Http\Controllers\Admin\TaxRateController::class);
