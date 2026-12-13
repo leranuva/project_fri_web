@@ -1,8 +1,8 @@
-<x-guest-layout seo-title="Seguimiento de cargas LCL & Paqquetes | Flat Rate Imports">
+<x-guest-layout seo-title="Seguimiento de cargas LCL & Paquetes | Flat Rate Imports">
     <x-ui.container>
         <div class="max-w-4xl mx-auto py-8 sm:py-12">
             <x-ui.card glassmorphism="true" padding="lg">
-                <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">Seguimiento de cargas LCL &amp; Paqquetes</h1>
+                <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">Seguimiento de cargas LCL &amp; Paquetes</h1>
                 <p class="text-white/80 mb-6">Consulta el último estado disponible con tu número de seguimiento.</p>
 
                 @if (session('tracking_error'))
