@@ -17,8 +17,8 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
-          extensions: dom, curl, libxml, mbstring, zip, pcntl, sqlite
+          php-version: '8.5'
+          extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo_sqlite, sodium
           coverage: none
 
       - name: Get Composer cache directory
@@ -34,6 +34,9 @@ jobs:
 
       - name: Install Composer dependencies
         run: composer install --prefer-dist --no-progress
+
+      - name: Check Composer platform requirements
+        run: composer check-platform-reqs --lock
 
       - name: Copy .env
         run: cp .env.example .env
@@ -54,7 +57,8 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
+          php-version: '8.5'
+          extensions: sodium
 
       - name: Install Composer dependencies
         run: composer install --prefer-dist --no-progress
