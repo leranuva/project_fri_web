@@ -1,0 +1,329 @@
+{
+  "review": {
+    "RadiosParaCarros": {
+      "audited_subheading": "8527.21.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, reproductor incorporado y presentación armado o CKD."
+    },
+    "CuchillosDeCocina": {
+      "audited_subheading": "8211.94.10.00",
+      "problem": "La subpartida describe hojas para cuchillos de mesa. La ficha dice cuchillos de cocina.",
+      "needed": "Referencia y presentación: cuchillo completo, hojas sueltas o juego con otras piezas."
+    },
+    "Refrigeradora": {
+      "audited_subheading": "8418.10.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, capacidad, configuración de refrigeración y puertas."
+    },
+    "ProtectoresParaIpods": {
+      "audited_subheading": "4202.12.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo compatible, material exterior y formato de funda o estuche."
+    },
+    "CineEnCasa": {
+      "audited_subheading": "8518.21.00.00",
+      "problem": "La subpartida describe un altavoz montado en su caja. La ficha dice cine en casa.",
+      "needed": "Modelo y componentes del sistema: amplificador, altavoces y reproductor."
+    },
+    "EquiposDeGrabacionYProduccion": {
+      "audited_subheading": "8519.81.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, tipo de señal y soporte de grabación."
+    },
+    "DVRParaCamarasDeSeguridad": {
+      "audited_subheading": "8521.90.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Medio de grabación y presentación armado o CKD."
+    },
+    "Cajas_PanelesEléctricos": {
+      "audited_subheading": "8537.10.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Tensión y si es un gabinete vacío o panel equipado."
+    },
+    "Freidora de aire/Air fryer": {
+      "audited_subheading": "8516.60.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y configuración: canasta, horno de convección o equipo combinado."
+    },
+    "Celulares_NuevosSolamente": {
+      "audited_subheading": "8517.12.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y tipo de teléfono celular."
+    },
+    "Ipods": {
+      "audited_subheading": "8471.30.00.00",
+      "problem": "La subpartida describe una computadora portátil con teclado y visualizador. La ficha dice iPod.",
+      "needed": "Familia y generación: touch, nano, classic o shuffle."
+    },
+    "CamarasDeVideo": {
+      "audited_subheading": "8525.80.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y funciones especiales del sensor."
+    },
+    "PisosDeMaderaEspesorSuperiorA5mmPeroInferiorOIgualA9mm": {
+      "audited_subheading": "4409.10.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Especie de madera, perfil, espesor y construcción."
+    },
+    "PisoFlotanteDeEspesorSuperiorA9mm": {
+      "audited_subheading": "4409.10.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Material y construcción: maciza, multicapa, laminada u otra."
+    },
+    "ManguerasDeAire": {
+      "audited_subheading": "3917.39.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Material, refuerzo, terminales y presión de trabajo."
+    },
+    "RepuestosElectricosParaAutos": {
+      "audited_subheading": "8512.20.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Número de pieza, función y vehículo compatible."
+    },
+    "EquiposElectrónicos": {
+      "audited_subheading": "8543.70.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y función principal de cada equipo."
+    },
+    "SoundBars": {
+      "audited_subheading": "8518.40.00.00",
+      "problem": "La subpartida describe amplificadores eléctricos de audiofrecuencia. La ficha dice barras de sonido.",
+      "needed": "Modelo, número de transductores y presencia de amplificador o subwoofer."
+    },
+    "MaquinaParaHacerHelados": {
+      "audited_subheading": "8418.69.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, sistema de refrigeración y uso doméstico o comercial."
+    },
+    "CamarasDeTelevisión": {
+      "audited_subheading": "8525.80.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, sensor y funciones especiales."
+    },
+    "ImpresorasWirless": {
+      "audited_subheading": "8443.32.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, técnica de impresión y demás funciones."
+    },
+    "ImpresorasIndustriales": {
+      "audited_subheading": "8443.32.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, técnica de impresión, sustrato y otras funciones."
+    },
+    "PartesDeAutoFiltrosGasolina": {
+      "audited_subheading": "8421.23.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Referencia y tipo de motor, en particular si es de inyección de gasolina."
+    },
+    "CamarasDeSeguridadConDVR": {
+      "audited_subheading": "8525.80.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Componentes del conjunto y modelos de cámaras y grabador."
+    },
+    "JuegoDeDadosAjustables": {
+      "audited_subheading": "8205.40.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Contenido y tamaño de accionamiento, y si son dados intercambiables o herramienta ajustable."
+    },
+    "NivelesLaser_LaserLevel": {
+      "audited_subheading": "9031.80.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y si mide niveles o proyecta líneas para alineación."
+    },
+    "JuegoDeDestornilladores": {
+      "audited_subheading": "8205.40.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Tipos de punta incluidos y contenido del juego."
+    },
+    "SierraVerticalDeCinta": {
+      "audited_subheading": "8461.10.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, material que corta y tipo de control."
+    },
+    "Drones": {
+      "audited_subheading": "8802.11.00.00",
+      "problem": "El código pertenece a helicópteros. La ficha dice drones y no identifica una aeronave de ese tipo.",
+      "needed": "Modelo, peso máximo de despegue, modo de control y función."
+    },
+    "HerramientasdeMano/Cepillos, formones y herramientas cortantes similares para trabajar madera/wood chisel/cortdor de vidrio/martillo": {
+      "audited_subheading": "8205.30.00.00",
+      "problem": "La subpartida se limita a herramientas de corte para madera. La ficha incluye cortavidrios y martillos.",
+      "needed": "Lista de herramientas separadas y función de cada una."
+    },
+    "ExtractorDeJugos/dispensador de jugo": {
+      "audited_subheading": "3924.90.00.00",
+      "problem": "El código pertenece a artículos domésticos de plástico. La ficha incluye extractores y dispensadores de jugo.",
+      "needed": "Modelo y función: extractor con motor, prensa manual o dispensador."
+    },
+    "FiltrosExtractorDeCocina": {
+      "audited_subheading": "8421.29.30.00",
+      "problem": "La subpartida está reservada a filtros para equipos médicos. La ficha dice filtros para extractores de cocina.",
+      "needed": "Modelo de campana y si es elemento filtrante suelto o equipo completo."
+    },
+    "Vajillas & set de platos": {
+      "audited_subheading": "6911.90.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Referencia y composición: porcelana, gres, loza u otro."
+    },
+    "RepuestosParaComputadoras": {
+      "audited_subheading": "8471.30.00.00",
+      "problem": "El código describe computadoras portátiles completas. La ficha dice repuestos.",
+      "needed": "Identificación y función de cada repuesto."
+    },
+    "HogarDecorativosparafiestas_Cintas/globos etc": {
+      "audited_subheading": "4821.90.00.00",
+      "problem": "El código describe etiquetas de papel o cartón. La ficha agrupa cintas, globos y artículos de fiesta.",
+      "needed": "Lista de artículos, composición y presentación."
+    },
+    "Piso flotante de pvc /lamina para pisos flotantes madera": {
+      "audited_subheading": "3918.10.10.00",
+      "problem": "El código solo cubre pisos de PVC. La ficha también incluye láminas de madera.",
+      "needed": "Separar PVC de madera y confirmar construcción y acabado."
+    },
+    "PartesDeAutoAireAcondicionado": {
+      "audited_subheading": "8414.80.10.00",
+      "problem": "La subpartida solo cubre compresores automotrices. La ficha abarca repuestos de aire acondicionado en general.",
+      "needed": "Número de pieza y función: compresor, condensador, evaporador u otro."
+    },
+    "Fresadora": {
+      "audited_subheading": "8205.10.00.00",
+      "problem": "La subpartida describe herramientas de mano de taladrar o roscar. La ficha dice fresadora.",
+      "needed": "Modelo, material trabajado y proceso de mecanizado."
+    },
+    "Track electricos para cortinas": {
+      "audited_subheading": "8501.10.10.00",
+      "problem": "La subpartida describe motores para juguetes. La ficha dice rieles eléctricos para cortinas.",
+      "needed": "Referencia, tensión y contenido: riel suelto, motor suelto o kit completo."
+    },
+    "Accesorios de bano ,  suministros de bano": {
+      "audited_subheading": "8212.10.10.00",
+      "problem": "La subpartida describe navajas de afeitar. La ficha abarca accesorios y suministros de baño.",
+      "needed": "Lista de piezas y material de cada accesorio."
+    },
+    "Juego detazas para café": {
+      "audited_subheading": "3924.10.90",
+      "problem": "El código pertenece a vajilla de plástico. La ficha especifica tazas de cerámica.",
+      "needed": "SKU o UPC y composición del juego: porcelana u otra cerámica."
+    },
+    "Licuadora y sus partes licuadoras velocidades ,  bd licuador de vidrio licuadora ,  licuadora industrial ,  licuadoras blender ,": {
+      "audited_subheading": "8509.40.10.00",
+      "problem": "El código cubre licuadoras domésticas completas. La ficha incluye aparatos industriales y partes.",
+      "needed": "Separar equipos domésticos, industriales y partes. Indicar modelo, potencia y uso."
+    },
+    "Adornos para hogar y oficina": {
+      "audited_subheading": "9405.50.90.90",
+      "problem": "El código pertenece a aparatos de alumbrado no eléctricos. La ficha solo indica adornos genéricos.",
+      "needed": "Identificar artículo, material y función de cada adorno."
+    },
+    "Peluches": {
+      "audited_subheading": "9503.00.29.00",
+      "problem": "La subpartida describe partes y accesorios de juguetes. La ficha dice peluches completos.",
+      "needed": "Referencia y figura que representa el juguete, y si tiene mecanismos adicionales."
+    },
+    "Lámparas de sala  adornos": {
+      "audited_subheading": "9405.20.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, montaje y si está diseñada exclusivamente para LED."
+    },
+    "SierrasDeMesa/Table saw": {
+      "audited_subheading": "8465.91.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, material trabajado, tipo de sierra y control."
+    },
+    "Bicicletas y demás velocípedos  (incluidos los triciclos de reparto), sin  motor.": {
+      "audited_subheading": "8712.00.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo y características que permiten evaluar el tipo especializado de la nota nacional."
+    },
+    "MaquinasDeCoser Singer & otras marcas": {
+      "audited_subheading": "8452.10.10.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, uso doméstico o industrial y presentación armado o CKD."
+    },
+    "Cocinas empotrables  De Inducción_": {
+      "audited_subheading": "8516.60.20.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, presencia de horno y presentación armado o CKD."
+    },
+    "Regalos de cumpleaños para el cuidado personal de las mujeres": {
+      "audited_subheading": "3304.99.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Contenido exacto, presentación y función de cada artículo del regalo."
+    },
+    "Compresor de aire portatil / 6 gall": {
+      "audited_subheading": "8414.40.10.00",
+      "problem": "La subpartida requiere un compresor montado en chasis remolcable con ruedas. La ficha solo identifica un equipo portátil de 6 galones.",
+      "needed": "Marca, modelo, potencia y montaje en chasis o equipo portátil."
+    },
+    "REPUESTO-MOTOR-OIL-PAN": {
+      "audited_subheading": "8708.99.11.00",
+      "problem": "La subpartida describe bastidores de chasis. La ficha dice cárteres de aceite para motores.",
+      "needed": "Número de parte OEM y motor compatible: encendido por chispa o por compresión."
+    },
+    "ESPEJO_BANO_LED": {
+      "audited_subheading": "9405.42.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, material reflectante, marco y función principal frente a la iluminación."
+    },
+    "INST_MUSICALES_ELECTRICOS": {
+      "audited_subheading": "9207.90.00.00",
+      "problem": "La subpartida residual no cubre toda la lista, que también incluye instrumentos de teclado.",
+      "needed": "Tipo de instrumento y modelo: guitarra, teclado, órgano, acordeón u otro."
+    },
+    "INTERRUPTORES-INTELIGENTES-8536": {
+      "audited_subheading": "8536.50.00.00",
+      "problem": "La subpartida registrada no coincide con una subpartida nacional de diez dígitos en el catálogo COMEX 002-2023.",
+      "needed": "Modelo, tensión, corriente y función de conmutación, seccionamiento o control."
+    },
+    "VASOS_VIDRIO_7013": {
+      "audited_subheading": "7013.37.00.00",
+      "problem": "La subpartida se limita a recipientes para beber dentro de la partida. La ficha agrupa artículos de vidrio para varios usos.",
+      "needed": "Separar vasos, copas, jarras y adornos, e identificar tipo de vidrio y uso."
+    }
+  },
+  "missing": {
+    "fi-6-juguetes": "Tipo de juguete, función y material.",
+    "fi-6-accesorios": "Tipo exacto de accesorio, función y material.",
+    "fi-18-bisuteria": "Material base y si contiene metal precioso.",
+    "fi-18-relojes": "Mecanismo, presentación y material de la caja.",
+    "fi-18-joyas": "Metal precioso, recubrimiento y piedras.",
+    "fi-48-parlantes": "Número de altavoces, tipo de montaje y si incluye amplificación.",
+    "fi-48-repuestos": "Pieza exacta y equipo al que se destina.",
+    "fi-71-vr": "Modelo, función principal, conectividad y si es autónomo.",
+    "fi-71-proyectores": "Tecnología y uso previsto, incluida compatibilidad directa con computadora.",
+    "fi-71-fundas": "Material de la superficie exterior y equipo que protege.",
+    "fi-71-conectores": "Tipo de conector, tensión y si se vende suelto o con arnés.",
+    "fi-83-faros": "Tipo de faro y si es óptica completa, lámpara o parte.",
+    "fi-83-filtros": "Fluido filtrado, tipo de filtro y sistema al que pertenece.",
+    "PrendasDeVestir-fi-110-prendas": "Tipo de prenda, fibra predominante y si es tejido de punto.",
+    "PrendasDeVestir-fi-110-calzado": "Material del corte y la suela, tipo de calzado y cobertura del tobillo.",
+    "PrendasDeVestir-fi-110-sabanas": "Fibra, construcción del tejido y si es estampado.",
+    "PrendasDeVestir-fi-110-edredones": "Si la pieza lleva relleno, composición y contenido del juego.",
+    "fi-114-helado": "Tipo de máquina, capacidad y si enfría activamente.",
+    "fi-114-jugos": "Si exprime, prensa, licúa o solo dispensa, y si es doméstica.",
+    "fi-114-batidos": "Si mezcla, licúa o dispensa, y tipo de motor y uso.",
+    "fi-134-luces": "Tipo de luminaria, fuente de luz y alimentación.",
+    "fi-134-interruptores": "Tensión, corriente y si es interruptor, regulador o panel con relés.",
+    "fi-134-cerraduras": "Dónde se instala, material y mecanismo de cierre.",
+    "fi-185-anzuelos": "Si el producto es anzuelo completo, parte o conjunto, y su presentación.",
+    "fi-185-senuelos": "Tipo y construcción del señuelo, y presencia de anzuelos.",
+    "fi-185-redes": "Uso, diseño, material y si es red de mano u otro tipo de red.",
+    "fi-185-caza": "Artículo específico y su función.",
+    "fi-189-led": "Modelo, tamaño y presentación armado o CKD.",
+    "fi-189-qled": "Modelo, tamaño y presentación armado o CKD.",
+    "fi-189-oled": "Modelo, tamaño y presentación armado o CKD.",
+    "fi-190-refrigeradores": "Tipo, capacidad, puertas, uso y si tiene congelador.",
+    "fi-190-congeladores": "Configuración horizontal o vertical y capacidad.",
+    "fi-190-bebidas": "Tipo de refrigeración, capacidad y presentación.",
+    "fi-190-vitrinas": "Diseño de expositor, características de refrigeración y presentación.",
+    "fi-190-equipos": "Función, capacidad y tecnología de producción de frío.",
+    "fi-236-sunco-dm-md-s-wh": "Regulador de 120 V y 3,75 A, vendido en varios tamaños de paquete. Falta el esquema de los elementos de conmutación y control.",
+    "fi-236-lanbon-l8-hsu": "Control de iluminación con pantalla, Wi-Fi, 120 V y 10 A. Falta confirmar cuántos relés o interruptores incorpora la unidad y cómo están montados.",
+    "fi-236-tuya-t3e": "Panel de cuatro pulgadas para iluminación y escenas. Falta verificar la tensión nominal y la configuración de los relés integrados.",
+    "PrendasDeVestir-edredon-675716768850": "UPC 675716768850. Falta verificar el relleno del edredón y qué piezas incluye el conjunto.",
+    "PrendasDeVestir-edredon-675716547820": "UPC 675716547820. Falta verificar el relleno del edredón y qué piezas incluye el conjunto.",
+    "PrendasDeVestir-edredon-086569551382": "UPC 086569551382. Falta verificar el relleno del edredón y qué piezas incluye el conjunto.",
+    "PrendasDeVestir-edredon-086569551375": "UPC 086569551375. Falta verificar el relleno del edredón y qué piezas incluye el conjunto.",
+    "PrendasDeVestir-edredon-022164188332": "UPC 022164188332. Falta verificar el relleno del edredón y qué piezas incluye el conjunto."
+  }
+}

@@ -93,34 +93,7 @@
                 <div class="space-y-4 pb-4 border-b border-white/10">
                     <h3 class="text-lg font-semibold text-white mb-4">Información de Aranceles</h3>
 
-                    {{-- Código Arancel --}}
-                    <div>
-                        <x-input-label for="arancel_code" :value="__('Código Arancel (NANDINA)')" class="text-white/90 mb-2" />
-                        <x-text-input 
-                            id="arancel_code" 
-                            name="arancel_code" 
-                            type="text" 
-                            class="auth-form-input" 
-                            :value="old('arancel_code')" 
-                            placeholder="Ej: 8471.30.11.00"
-                        />
-                        <p class="mt-1 text-xs text-white/60">Código NANDINA del producto (opcional)</p>
-                        <x-input-error class="mt-2" :messages="$errors->get('arancel_code')" />
-                    </div>
-
-                    {{-- Subpartida Arancelaria --}}
-                    <div>
-                        <x-input-label for="arancel_subpartida" :value="__('Subpartida Arancelaria')" class="text-white/90 mb-2" />
-                        <x-text-input 
-                            id="arancel_subpartida" 
-                            name="arancel_subpartida" 
-                            type="text" 
-                            class="auth-form-input" 
-                            :value="old('arancel_subpartida')" 
-                            placeholder="Ej: 8471.30.11"
-                        />
-                        <x-input-error class="mt-2" :messages="$errors->get('arancel_subpartida')" />
-                    </div>
+                    <x-admin.tariff-picker />
 
                     {{-- Ad-Valorem --}}
                     <div>

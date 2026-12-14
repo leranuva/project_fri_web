@@ -147,6 +147,11 @@
                             <span>Productos</span>
                         </a>
                     </li>
+                    <li>
+                        <a href="{{ route('admin.tariff-catalog.index') }}" class="user-profile-menu-item {{ request()->routeIs('admin.tariff-catalog.*') ? 'active' : '' }}" @click="profileMenuOpen = false">
+                            <span>Catálogo arancelario</span>
+                        </a>
+                    </li>
                 @endif
             </ul>
 

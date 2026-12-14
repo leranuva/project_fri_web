@@ -15,6 +15,8 @@ class Package extends Model
         'origin',
         'destination',
         'description',
+        'cargo_type',
+        'package_count',
         'weight',
         'value',
         'shipped_date',
@@ -25,6 +27,7 @@ class Package extends Model
     ];
 
     protected $casts = [
+        'package_count' => 'integer',
         'weight' => 'decimal:2',
         'value' => 'decimal:2',
         'shipped_date' => 'date',
