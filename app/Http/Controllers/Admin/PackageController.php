@@ -62,6 +62,8 @@ class PackageController extends Controller
             'origin' => ['nullable', 'string', 'max:255'],
             'destination' => ['nullable', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
+            'cargo_type' => ['nullable', 'string', 'max:80'],
+            'package_count' => ['nullable', 'integer', 'min:1', 'max:4294967295'],
             'weight' => ['nullable', 'numeric', 'min:0'],
             'value' => ['nullable', 'numeric', 'min:0'],
             'shipped_date' => ['nullable', 'date'],
@@ -86,6 +88,8 @@ class PackageController extends Controller
             'destination' => $validated['destination'] ?? null,
             'description' => $validated['description'] ?? null,
             'weight' => $validated['weight'] ?? null,
+            'cargo_type' => $validated['cargo_type'] ?? null,
+            'package_count' => $validated['package_count'] ?? null,
             'value' => $validated['value'] ?? null,
             'shipped_date' => $validated['shipped_date'] ?? null,
             'estimated_delivery' => $validated['estimated_delivery'] ?? null,
@@ -132,6 +136,8 @@ class PackageController extends Controller
             'origin' => ['nullable', 'string', 'max:255'],
             'destination' => ['nullable', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
+            'cargo_type' => ['nullable', 'string', 'max:80'],
+            'package_count' => ['nullable', 'integer', 'min:1', 'max:4294967295'],
             'weight' => ['nullable', 'numeric', 'min:0'],
             'value' => ['nullable', 'numeric', 'min:0'],
             'shipped_date' => ['nullable', 'date'],
@@ -162,6 +168,7 @@ class PackageController extends Controller
             'delivered_date' => $validated['delivered_date'] ?? null,
             'notes' => $validated['notes'] ?? null,
         ];
+        $attributes += array_intersect_key($validated, array_flip(['cargo_type', 'package_count']));
 
         DB::transaction(function () use ($id, $attributes, $validated) {
             $package = Package::lockForUpdate()->findOrFail($id);

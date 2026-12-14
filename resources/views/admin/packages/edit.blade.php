@@ -210,6 +210,7 @@
                     </div>
                 </div>
 
+                @include('admin.packages.cargo-details')
                 @include('admin.packages.public-event')
 
                 {{-- Notas --}}

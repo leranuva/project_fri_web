@@ -1,4 +1,4 @@
-<x-guest-layout>
+<x-guest-layout seo-title="Información de cargas LCL & Paquetes | Flat Rate Imports">
     <div class="min-h-screen flex flex-col" style="padding-top: 0;">
         <x-ui.container>
             <div class="max-w-4xl mx-auto py-8 sm:py-12">
@@ -15,11 +15,10 @@
                     </a>
                 </div>
 
-                {{-- Información del paquete --}}
                 <x-ui.card glassmorphism="true" padding="lg" class="mb-6">
                     <div class="text-center mb-6">
                         <h1 class="text-3xl sm:text-4xl font-bold text-white mb-2">
-                            Información del Paquete
+                            Información de cargas LCL &amp; Paquetes
                         </h1>
                         <div class="text-white/80 text-lg" x-data="{ copied: false }">
                             <p>Número de seguimiento</p>
@@ -65,6 +64,18 @@
                             </span>
                         </div>
                     </div>
+
+                    <section class="mb-6 border-t border-white/20 pt-5 text-white">
+                        <h2 class="mb-3 text-xl font-semibold">Datos del envío</h2>
+                        <dl class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                            @foreach ($shipmentDetails as $label => $value)
+                                <div class="rounded-lg border border-white/20 bg-white/5 p-3">
+                                    <dt class="text-sm text-white/80">{{ $label }}</dt>
+                                    <dd class="font-semibold">{{ $value ?? 'No registrado' }}</dd>
+                                </div>
+                            @endforeach
+                        </dl>
+                    </section>
 
                     @if (!empty($events))
                         @php($latest = $events[0])

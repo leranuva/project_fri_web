@@ -37,11 +37,19 @@ class TrackingController extends Controller
 
         $status = $package->status;
         $carrier = $package->carrier;
+        $shipmentDetails = [
+            'Tipo de carga' => $package->cargo_type,
+            'Peso total' => $package->weight === null ? null : number_format((float) $package->weight, 2, ',', '.').' lb',
+            'Número de paquetes o bultos' => $package->package_count,
+            'Fecha de envío' => $package->shipped_date?->format('d/m/Y'),
+            'Entrega estimada' => $package->estimated_delivery?->format('d/m/Y'),
+            'Fecha de entrega' => $status === 'delivered' ? $package->delivered_date?->format('d/m/Y') : null,
+        ];
         $events = collect($package->tracking_history ?? [])
             ->filter(fn ($event) => is_array($event) && ($event['public'] ?? false) === true)
             ->reverse()->sortByDesc('date')->values()->all();
 
-        return response()->view('tracking.result', compact('trackingNumber', 'status', 'carrier', 'events'))
+        return response()->view('tracking.result', compact('trackingNumber', 'status', 'carrier', 'events', 'shipmentDetails'))
             ->header('Cache-Control', 'private, no-store');
     }
 }

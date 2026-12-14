@@ -85,7 +85,19 @@
                 @endif
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                    @if($package->weight)
+                    @if($package->cargo_type)
+                        <div>
+                            <p class="text-white/60 text-sm mb-1">Tipo de carga</p>
+                            <p class="text-white font-semibold">{{ $package->cargo_type }}</p>
+                        </div>
+                    @endif
+                    @if($package->package_count !== null)
+                        <div>
+                            <p class="text-white/60 text-sm mb-1">Número de paquetes o bultos</p>
+                            <p class="text-white font-semibold">{{ $package->package_count }}</p>
+                        </div>
+                    @endif
+                    @if($package->weight !== null)
                         <div>
                             <p class="text-white/60 text-sm mb-1">Peso</p>
                             <p class="text-white font-semibold">{{ number_format($package->weight, 2) }} lbs</p>

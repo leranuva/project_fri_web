@@ -62,7 +62,11 @@ class PackageAccessTest extends TestCase
         Http::fake();
         $admin = User::factory()->create(['role' => 'admin']);
         $number = 'TEST-MANUAL-2026';
-        $data = ['tracking_number' => $number, 'carrier' => 'USPS', 'status' => 'in_transit'];
+        $data = [
+            'tracking_number' => $number, 'carrier' => 'USPS', 'status' => 'in_transit',
+            'cargo_type' => 'Marítima LCL', 'package_count' => 3, 'weight' => 24.5,
+            'shipped_date' => '2026-12-12',
+        ];
         $this->actingAs($admin)->post(route('admin.packages.store'), $data)
             ->assertRedirect(route('admin.packages.index'));
         $package = Package::where('tracking_number', $number)->firstOrFail();
@@ -77,7 +81,10 @@ class PackageAccessTest extends TestCase
         $this->get(route('tracking.show', $number))->assertOk()
             ->assertSee('Entregado en el buzón')->assertSee('Ridgewood, NY')
             ->assertSee('Ver todo el historial')->assertSee('En tránsito')
+            ->assertSee('Información de cargas LCL & Paquetes')->assertSee('Marítima LCL')
+            ->assertSee('Número de paquetes o bultos')->assertSee('24,50 lb')->assertSee('12/12/2026')
             ->assertDontSee('Private admin note');
+        $this->assertSame(3, $package->fresh()->package_count);
         $this->assertCount(2, $package->fresh()->tracking_history);
         Http::assertNothingSent();
     }
@@ -95,6 +102,7 @@ class PackageAccessTest extends TestCase
 
         $this->get('/tracking/TEST12345')->assertOk()
             ->assertSee('Entregado')
+            ->assertSee('No registrado')
             ->assertDontSee('Private package note')
             ->assertDontSee('Private destination');
         $this->get('/tracking/TEST123')->assertRedirect(route('tracking.index'));
