@@ -14,6 +14,8 @@ class AdminTariffPickerTest extends TestCase
 
     public function test_an_admin_can_find_and_assign_a_tariff_without_using_its_duty(): void
     {
+        $this->withoutVite();
+
         DB::table('tariff_entries')->insert([
             [
                 'code' => '8471',
